@@ -7,7 +7,7 @@ export const personalInfo = {
   location: "India",
   stats: [
     { label: "LeetCode Solved", value: "150+", detail: "Algorithms & Data Structures" },
-    { label: "Academic CGPA", value: "8.38", detail: "B.Tech Computer Science & Eng." },
+    { label: "Academic CGPA", value: "8.69", detail: "B.Tech Computer Science & Eng." },
     { label: "Energy Optimization", value: "19.86%", detail: "CPU Scheduler DVFS Benchmark" },
     { label: "Proctored Certifications", value: "5+", detail: "Infosys, Tech Veda, Coding Tantra" },
   ],
@@ -179,7 +179,7 @@ export const educationData = [
     institution: "Lovely Professional University",
     location: "Phagwara, Punjab",
     period: "Aug 2024 — Present",
-    score: "CGPA: 8.38 / 10.0",
+    score: "CGPA: 8.69 / 10.0",
     highlights: [
       "Core Coursework: Data Structures & Algorithms, Operating Systems, Database Management Systems, Object-Oriented Programming.",
       "Completed intensive UI/UX Design & Prototyping training with Grade A certification.",
