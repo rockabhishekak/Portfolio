@@ -90,7 +90,7 @@ export default function Credentials() {
           <div className="space-y-3">
             <div className="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 pb-1">
               <Award className="w-4 h-4 text-indigo-500" />
-              <span>Proctored Professional Certifications</span>
+              <span>Certificates & Training</span>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -119,7 +119,7 @@ export default function Credentials() {
                   </div>
 
                   <div className="pt-3 mt-3 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 font-mono">
-                    <span>Credential: {cert.credentialId}</span>
+                    <a href={cert.url} target="_blank" rel="noreferrer" className="underline">View certificate</a>
                     <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" />
                   </div>
                 </Card3D>

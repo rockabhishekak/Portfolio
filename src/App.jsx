@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import Navbar from './components/Navbar';
 import ScrollVideoHero from './components/ScrollVideoHero';
 import Hero3D from './components/Hero3D';
@@ -12,27 +12,17 @@ import ResumeModal from './components/ResumeModal';
 import { Film, Box } from 'lucide-react';
 
 export default function App() {
-  const [isDark, setIsDark] = useState(() => {
-    if (typeof window === 'undefined') return true;
-    const saved = localStorage.getItem('theme');
-    if (saved) return saved === 'dark';
-    return window.matchMedia('(prefers-color-scheme: dark)').matches;
-  });
+  const [isDark, setIsDark] = useState(() => document.documentElement.classList.contains('dark'));
   const [isResumeOpen, setIsResumeOpen] = useState(false);
   const [heroMode, setHeroMode] = useState('video'); // 'video' or 'mesh'
 
-  useEffect(() => {
-    if (isDark) {
-      document.documentElement.classList.add('dark');
-      localStorage.setItem('theme', 'dark');
-    } else {
-      document.documentElement.classList.remove('dark');
-      localStorage.setItem('theme', 'light');
-    }
-  }, [isDark]);
-
   const toggleTheme = () => {
-    setIsDark((prev) => !prev);
+    const dark = !isDark;
+    document.documentElement.classList.toggle('dark', dark);
+    setIsDark(dark);
+    try {
+      localStorage.setItem('theme', dark ? 'dark' : 'light');
+    } catch { /* The toggle still works for this visit. */ }
   };
 
   return (

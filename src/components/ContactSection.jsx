@@ -15,7 +15,6 @@ import { GithubIcon, LinkedinIcon } from './Icons';
 
 export default function ContactSection() {
   const [copied, setCopied] = useState(false);
-  const [formSubmitted, setFormSubmitted] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -23,19 +22,21 @@ export default function ContactSection() {
     message: '',
   });
 
-  const handleCopyEmail = () => {
-    navigator.clipboard.writeText(personalInfo.contacts.email);
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(personalInfo.contacts.email);
+    } catch {
+      window.prompt("Copy this email address", personalInfo.contacts.email);
+      return;
+    }
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
   };
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    setFormSubmitted(true);
-    setTimeout(() => {
-      setFormSubmitted(false);
-      setFormData({ name: '', email: '', subject: '', message: '' });
-    }, 4000);
+    const body = [formData.message, '', formData.name, formData.email].join('\n');
+    window.location.href = `mailto:${personalInfo.contacts.email}?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(body)}`;
   };
 
   return (
@@ -148,22 +149,9 @@ export default function ContactSection() {
               Send a Message
             </h3>
             <p className="text-xs text-slate-600 dark:text-slate-400 mb-6">
-              Have a role or engineering query? Drop a message and I will reply within 24 hours.
+              Open a draft in your email app, then send it from there.
             </p>
 
-            {formSubmitted ? (
-              <div className="p-8 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-center space-y-3">
-                <div className="w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-500 mx-auto flex items-center justify-center">
-                  <Check className="w-6 h-6" />
-                </div>
-                <h4 className="font-bold text-lg text-slate-900 dark:text-white">
-                  Message Dispatched Successfully!
-                </h4>
-                <p className="text-xs text-slate-600 dark:text-slate-400 max-w-sm mx-auto">
-                  Thank you for reaching out, Abhishek will get back to you promptly at your provided email.
-                </p>
-              </div>
-            ) : (
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
@@ -228,10 +216,9 @@ export default function ContactSection() {
                   className="w-full inline-flex items-center justify-center gap-2 py-3 rounded-xl bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-500 hover:to-blue-500 text-white text-sm font-semibold shadow-lg shadow-indigo-500/25 transition-all hover:scale-[1.01] active:scale-[0.99]"
                 >
                   <Send className="w-4 h-4" />
-                  <span>Send Direct Message</span>
+                  <span>Open Email Draft</span>
                 </button>
               </form>
-            )}
           </Card3D>
         </div>
       </div>
