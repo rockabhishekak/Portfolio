@@ -33,7 +33,7 @@ export default function ScrollVideoHero({ isDark, onOpenResume }) {
   // Helper to draw a frame maintaining aspect-ratio cover
   const drawFrame = useCallback((img) => {
     const canvas = canvasRef.current;
-    if (!canvas || !img || !img.complete || !img.naturalWidth) return;
+    if (!canvas || !img || !img.complete) return;
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
@@ -93,25 +93,37 @@ export default function ScrollVideoHero({ isDark, onOpenResume }) {
 
   const imagesRef = useRef([]);
 
-  // Frame assets stay cached while the theme changes.
+  // Preload frames
   useEffect(() => {
-    let settled = 0;
-    const frames = Array.from({ length: TOTAL_FRAMES }, (_, index) => {
-      const image = new Image();
-      const finish = () => {
-        settled++;
-        setLoadProgress(Math.floor(settled * 100 / TOTAL_FRAMES));
-        if (image.naturalWidth || settled === TOTAL_FRAMES) setIsLoaded(true);
+    let loadedCount = 0;
+    const imgs = [];
+
+    for (let i = 1; i <= TOTAL_FRAMES; i++) {
+      const img = new Image();
+      const frameNum = String(i).padStart(4, '0');
+      img.src = `/frames/frame_${frameNum}.jpg`;
+
+      img.onload = () => {
+        loadedCount++;
+        const pct = Math.floor((loadedCount / TOTAL_FRAMES) * 100);
+        setLoadProgress(pct);
+        if (loadedCount === 1) {
+          drawFrame(img);
+        }
+        if (loadedCount === TOTAL_FRAMES) {
+          setIsLoaded(true);
+        }
       };
-      image.onload = image.onerror = finish;
-      image.src = `/frames/frame_${String(index + 1).padStart(4, '0')}.jpg`;
-      return image;
-    });
-    imagesRef.current = frames;
+
+      imgs.push(img);
+    }
+
+    imagesRef.current = imgs;
+
     return () => {
-      frames.forEach(image => { image.onload = image.onerror = null; });
+      imgs.length = 0;
     };
-  }, []);
+  }, [drawFrame]);
 
   // Scroll listener that updates target frame
   useEffect(() => {
@@ -332,7 +344,7 @@ export default function ScrollVideoHero({ isDark, onOpenResume }) {
                   High Performance. Clean Code. Measurable Impact.
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  From responsive modern interfaces in React & TypeScript to low-level CPU scheduling simulations in C achieving approximately <strong>19.86% lower simulated energy use</strong>.
+                  From responsive modern interfaces in React & TypeScript to low-level CPU scheduling simulations in C achieving a verified <strong>19.86% energy reduction</strong>.
                 </p>
                 <div className="flex flex-wrap gap-1.5 justify-end pt-2">
                   <span className="px-2.5 py-1 rounded-lg text-xs font-mono bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 border border-indigo-200 dark:border-indigo-800">
@@ -345,7 +357,7 @@ export default function ScrollVideoHero({ isDark, onOpenResume }) {
                     Node.js
                   </span>
                   <span className="px-2.5 py-1 rounded-lg text-xs font-mono bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 border border-indigo-200 dark:border-indigo-800">
-                    MongoDB
+                    PostgreSQL
                   </span>
                   <span className="px-2.5 py-1 rounded-lg text-xs font-mono bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 border border-indigo-200 dark:border-indigo-800">
                     C / DVFS

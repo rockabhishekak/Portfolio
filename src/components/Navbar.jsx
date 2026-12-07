@@ -73,7 +73,7 @@ export default function Navbar({ isDark, toggleTheme, onOpenResume }) {
           {/* Theme Switcher */}
           <button
             onClick={toggleTheme}
-            aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+            aria-label="Toggle Theme"
             className="w-10 h-10 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/70 text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 backdrop-blur-md flex items-center justify-center transition-all hover:scale-105 active:scale-95 shadow-sm"
           >
             {isDark ? (
@@ -96,7 +96,6 @@ export default function Navbar({ isDark, toggleTheme, onOpenResume }) {
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle Menu"
-            aria-expanded={mobileMenuOpen}
             className="lg:hidden w-10 h-10 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/70 text-slate-700 dark:text-slate-300 flex items-center justify-center transition-colors"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}

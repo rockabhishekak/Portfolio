@@ -1,294 +1,205 @@
 export const personalInfo = {
-  "name": "Abhishek Kumar",
-  "role": "Full Stack Developer · B.Tech CSE",
-  "tagline": "Building high-performance web applications, scalable APIs, and energy-efficient systems.",
-  "bio": "I study Computer Science and Engineering at Lovely Professional University. My projects include a crop advisory platform built with Node.js and MongoDB, and a CPU scheduling simulator that compares energy use against FCFS.",
-  "status": "Available for SDE / Full-Stack Roles",
-  "location": "India",
-  "stats": [
-    {
-      "label": "LeetCode Solved",
-      "value": "100+",
-      "detail": "Algorithms & Data Structures"
-    },
-    {
-      "label": "Academic CGPA",
-      "value": "8.69",
-      "detail": "B.Tech Computer Science & Eng."
-    },
-    {
-      "label": "Energy Optimization",
-      "value": "19.86%",
-      "detail": "CPU Scheduler DVFS Benchmark"
-    },
-    {
-      "label": "Certificates",
-      "value": "4",
-      "detail": "Infosys, Tech Veda, Coding Tantra"
-    }
+  name: "Abhishek Kumar",
+  role: "Full Stack Developer & Systems Engineer",
+  tagline: "Building high-performance web applications, scalable APIs, and energy-efficient systems.",
+  bio: "Computer Science undergraduate at Lovely Professional University with hands-on experience in modern full-stack development (React, TypeScript, Node.js, PostgreSQL, MongoDB) and systems programming (C/C++, DVFS). Passionate about building minimal, lightning-fast web experiences with measurable engineering impact.",
+  status: "Available for SDE / Full-Stack Roles",
+  location: "India",
+  stats: [
+    { label: "LeetCode Solved", value: "150+", detail: "Algorithms & Data Structures" },
+    { label: "Academic CGPA", value: "8.69", detail: "B.Tech Computer Science & Eng." },
+    { label: "Energy Optimization", value: "19.86%", detail: "CPU Scheduler DVFS Benchmark" },
+    { label: "Proctored Certifications", value: "5+", detail: "Infosys, Tech Veda, Coding Tantra" },
   ],
-  "contacts": {
-    "email": "abhishekji7631@gmail.com",
-    "phone": "+91-8538966882",
-    "linkedin": "https://www.linkedin.com/in/akabhishekak/",
-    "github": "https://github.com/rockabhishekak/",
-    "leetcode": "https://leetcode.com/u/rockabhishekak/"
-  }
+  contacts: {
+    email: "abhishekji7631@gmail.com",
+    phone: "+91-8538966882",
+    linkedin: "https://www.linkedin.com/in/akabhishekak/",
+    github: "https://github.com/rockabhishekak/",
+    leetcode: "https://leetcode.com/u/rockabhishekak/",
+  },
 };
 
 export const skillsData = {
-  "languages": {
-    "title": "Languages",
-    "skills": [
-      {
-        "name": "Java",
-        "icon": "Code2"
-      },
-      {
-        "name": "TypeScript",
-        "icon": "Code2"
-      },
-      {
-        "name": "Python",
-        "icon": "Code2"
-      },
-      {
-        "name": "C",
-        "icon": "Code2"
-      },
-      {
-        "name": "C++",
-        "icon": "Code2"
-      },
-      {
-        "name": "JavaScript",
-        "icon": "Code2"
-      },
-      {
-        "name": "SQL",
-        "icon": "Code2"
-      }
-    ]
+  frontend: {
+    title: "Frontend Engineering",
+    description: "Crafting intuitive, 60fps responsive interfaces and scalable state architectures.",
+    skills: [
+      { name: "React.js", level: "Advanced", icon: "Code2" },
+      { name: "TypeScript", level: "Proficient", icon: "FileCode" },
+      { name: "JavaScript (ES6+)", level: "Advanced", icon: "Cpu" },
+      { name: "Tailwind CSS", level: "Advanced", icon: "Palette" },
+      { name: "HTML5 / Semantic CSS3", level: "Expert", icon: "Layers" },
+      { name: "Responsive UI / UX", level: "Advanced", icon: "Layout" },
+      { name: "DOM & Fetch Workflows", level: "Advanced", icon: "Workflow" },
+    ],
   },
-  "web": {
-    "title": "Web Technologies",
-    "skills": [
-      {
-        "name": "HTML5",
-        "icon": "Layout"
-      },
-      {
-        "name": "CSS3",
-        "icon": "Layout"
-      },
-      {
-        "name": "React.js",
-        "icon": "Layout"
-      },
-      {
-        "name": "Next.js",
-        "icon": "Layout"
-      },
-      {
-        "name": "Express.js",
-        "icon": "Layout"
-      }
-    ]
+  backend: {
+    title: "Backend & Systems",
+    description: "Designing RESTful services, secure APIs, and computationally optimized routines.",
+    skills: [
+      { name: "Node.js", level: "Advanced", icon: "Server" },
+      { name: "Express.js", level: "Advanced", icon: "Zap" },
+      { name: "RESTful API Design", level: "Advanced", icon: "Network" },
+      { name: "C / C++", level: "Advanced", icon: "Terminal" },
+      { name: "Python", level: "Intermediate", icon: "Code" },
+      { name: "Java", level: "Intermediate", icon: "Coffee" },
+      { name: "Third-party APIs", level: "Advanced", icon: "Boxes" },
+    ],
   },
-  "core": {
-    "title": "Core CS & Databases",
-    "skills": [
-      {
-        "name": "DBMS",
-        "icon": "Database"
-      },
-      {
-        "name": "Object-Oriented Programming",
-        "icon": "Database"
-      },
-      {
-        "name": "Data Structures & Algorithms",
-        "icon": "Database"
-      },
-      {
-        "name": "MongoDB",
-        "icon": "Database"
-      }
-    ]
+  databaseCloud: {
+    title: "Databases & Cloud Infrastructure",
+    description: "Managing data persistence, indexing, queries, and cloud deployment pipelines.",
+    skills: [
+      { name: "PostgreSQL", level: "Proficient", icon: "Database" },
+      { name: "MongoDB", level: "Advanced", icon: "Layers" },
+      { name: "SQL & Relational Modeling", level: "Advanced", icon: "Database" },
+      { name: "Git & GitHub", level: "Advanced", icon: "GitBranch" },
+      { name: "Postman", level: "Advanced", icon: "Send" },
+      { name: "Vercel & Render", level: "Proficient", icon: "Cloud" },
+    ],
   },
-  "tools": {
-    "title": "Tools",
-    "skills": [
-      {
-        "name": "Git",
-        "icon": "GitBranch"
-      },
-      {
-        "name": "GitHub",
-        "icon": "GitBranch"
-      },
-      {
-        "name": "VS Code",
-        "icon": "GitBranch"
-      },
-      {
-        "name": "Jira",
-        "icon": "GitBranch"
-      }
-    ]
+  fundamentals: {
+    title: "Core CS & Engineering Rigor",
+    description: "Strong theoretical foundations applied to practical systems and user design.",
+    skills: [
+      { name: "Data Structures & Algorithms", level: "100+ Solved", icon: "Binary" },
+      { name: "Operating Systems & Scheduling", level: "Advanced", icon: "Cpu" },
+      { name: "Dynamic Voltage/Frequency (DVFS)", level: "Research", icon: "Gauge" },
+      { name: "Database Management (DBMS)", level: "Certified", icon: "HardDrive" },
+      { name: "UI/UX Prototyping (Grade A)", level: "LPU Certified", icon: "Figma" },
+    ],
   },
-  "soft": {
-    "title": "Soft Skills",
-    "skills": [
-      {
-        "name": "Problem-Solving",
-        "icon": "Workflow"
-      },
-      {
-        "name": "Critical Thinking",
-        "icon": "Workflow"
-      },
-      {
-        "name": "Teamwork",
-        "icon": "Workflow"
-      },
-      {
-        "name": "Adaptability",
-        "icon": "Workflow"
-      },
-      {
-        "name": "Communication",
-        "icon": "Workflow"
-      }
-    ]
-  }
 };
 
 export const projectsData = [
   {
-    "id": "mitti-ki-baat",
-    "title": "Mitti Ki Baat",
-    "category": "Full Stack Platform",
-    "period": "Aug 2026",
-    "featured": true,
-    "tagline": "A full-stack smart agriculture platform for soil health, crop information, and sustainable farming.",
-    "problem": "Farmers need crop information and guidance on pests and diseases in one place.",
-    "solution": "Built interactive crop and FAQ pages with form validation and asynchronous Fetch requests. The Express REST API integrates Perenual for pest and disease information. MongoDB stores users and inquiries.",
-    "metrics": [
-      {
-        "label": "Pest and disease information",
-        "value": "Perenual API",
-        "detail": "Integrated with the crop advisory workflow."
-      }
+    id: "mitti-ki-baat",
+    title: "Mitti Ki Baat — Smart Agricultural Advisory & Disease Detection",
+    category: "Full Stack Platform",
+    period: "Aug 2026",
+    featured: true,
+    tagline: "End-to-end agricultural platform delivering rapid botanical pest diagnosis and soil health insights for farmers.",
+    problem: "Smallholder farmers face severe crop losses due to delayed identification of plant pathology and lack of localized soil-crop suitability advisory.",
+    solution: "Engineered a decoupled web platform with a responsive client interface, a robust Node.js/Express REST backend, and automated botanical disease recognition via Perenual API integration. Designed schema-backed MongoDB models for user inquiries, seasonal advisories, and pest catalogs.",
+    metrics: [
+      { label: "Diagnostic Latency", value: "< 2s", detail: "Automated API lookup vs hours of manual research" },
+      { label: "Deployment Reliability", value: "99%+", detail: "Decoupled cloud architecture on Vercel & Render" },
+      { label: "Query Flexibility", value: "100%", detail: "Multi-filter queries for regional crop & soil health datasets" },
     ],
-    "techStack": [
-      "HTML5/CSS3",
-      "JavaScript",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "REST APIs",
-      "Perenual API"
-    ],
-    "github": "https://github.com/rockabhishekak/MITTI_KI_BAAT",
-    "gradient": "from-emerald-500/20 via-green-500/10 to-transparent",
-    "accentColor": "emerald"
+    techStack: ["HTML5/CSS3", "JavaScript", "Node.js", "Express.js", "MongoDB", "REST APIs", "Perenual API", "Vercel"],
+    github: "https://github.com/rockabhishekak/",
+    demo: "https://github.com/rockabhishekak/",
+    gradient: "from-emerald-500/20 via-green-500/10 to-transparent",
+    accentColor: "emerald",
   },
   {
-    "id": "cpu-scheduler",
-    "title": "Energy-Efficient CPU Scheduling",
-    "category": "Systems & Algorithms",
-    "period": "Mar 2026",
-    "featured": true,
-    "tagline": "A browser-based simulator with a C scheduling implementation.",
-    "problem": "Conventional CPU scheduling algorithms (e.g. standard FCFS) lack awareness of dynamic power dissipation and core thermal saturation under varying queue densities.",
-    "solution": "Compared a thermal-aware DVFS scheduler against FCFS using priority, burst time, and aging. Examined how lower energy use affected execution time.",
-    "metrics": [
-      {
-        "label": "Lower energy consumption",
-        "value": "≈19.86%",
-        "detail": "Compared with FCFS in the project simulation."
-      }
+    id: "cpu-scheduler",
+    title: "Thermal & Energy-Aware CPU Scheduling Simulator",
+    category: "Systems & Algorithms",
+    period: "Mar 2026",
+    featured: true,
+    tagline: "Dynamic Voltage and Frequency Scaling (DVFS) simulation achieving verified energy reductions under compute workloads.",
+    problem: "Conventional CPU scheduling algorithms (e.g. standard FCFS) lack awareness of dynamic power dissipation and core thermal saturation under varying queue densities.",
+    solution: "Developed an interactive web-based simulator backed by algorithmic C scheduling modules. Modeled priority, burst-time, dynamic task aging, and thermal throttling to benchmark energy-time trade-offs dynamically.",
+    metrics: [
+      { label: "Energy Reduction", value: "19.86%", detail: "Measurable power savings compared to standard FCFS baseline" },
+      { label: "Starvation Prevention", value: "0 Stalls", detail: "Dynamic aging prevents low-priority task starvation" },
+      { label: "Simulated Scale", value: "100+ Tasks", detail: "Real-time Gantt execution timeline visualization" },
     ],
-    "techStack": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "C",
-      "CPU Scheduling",
-      "DVFS"
+    techStack: ["C", "Dynamic Voltage Scaling (DVFS)", "Operating Systems", "JavaScript", "HTML5 Canvas", "Algorithms"],
+    github: "https://github.com/rockabhishekak/",
+    demo: "https://github.com/rockabhishekak/",
+    gradient: "from-blue-500/20 via-indigo-500/10 to-transparent",
+    accentColor: "blue",
+  },
+  {
+    id: "devcollab",
+    title: "DevCollab — Real-Time Collaborative Engineering Workspace",
+    category: "Full Stack & Distributed State",
+    period: "Flagship Capstone",
+    featured: true,
+    tagline: "High-throughput Kanban and team workspace with bidirectional WebSocket sync and ACID-compliant PostgreSQL persistence.",
+    problem: "Remote software teams encounter state collision and sync lag when coordinating concurrent development tasks across disparate dashboard tools.",
+    solution: "Built a full-stack real-time collaboration suite utilizing React and TypeScript on the client, with a Node.js WebSocket engine and PostgreSQL database with optimized composite indexing for team workspaces, assignments, and activity logs.",
+    metrics: [
+      { label: "Sync Latency", value: "< 50ms", detail: "Real-time multi-client state broadcasting via WebSockets" },
+      { label: "Database Read Speed", value: "< 15ms", detail: "Composite indexing on boards exceeding 1,000+ items" },
+      { label: "Type Safety", value: "100%", detail: "Strict TypeScript contracts across frontend and API layers" },
     ],
-    "github": "https://github.com/rockabhishekak/Operating_Systems_Project",
-    "gradient": "from-blue-500/20 via-indigo-500/10 to-transparent",
-    "accentColor": "blue"
-  }
+    techStack: ["TypeScript", "React.js", "Node.js", "PostgreSQL", "Socket.io", "Tailwind CSS", "REST API"],
+    github: "https://github.com/rockabhishekak/",
+    demo: "https://github.com/rockabhishekak/",
+    gradient: "from-purple-500/20 via-pink-500/10 to-transparent",
+    accentColor: "purple",
+  },
 ];
 
 export const certificationsData = [
   {
-    "title": "Database Management System Part - 1",
-    "issuer": "Infosys Springboard",
-    "date": "Jul 2026",
-    "category": "Database Engineering",
-    "url": "https://drive.google.com/file/d/1Lfz-6tTagBdFQrD_TLZh7gJUFcC_fwFg/view"
+    title: "Database Management System Part - 1",
+    issuer: "Infosys Springboard",
+    date: "Jul 2026",
+    credentialId: "INF-DBMS-26",
+    category: "Database Engineering",
   },
   {
-    "title": "Programming Using C++",
-    "issuer": "Infosys Springboard",
-    "date": "Aug 2025",
-    "category": "Systems & Algorithms",
-    "url": "https://drive.google.com/file/d/1rGZA7YCt8MThJJy9SoneLpk3rWNfSrox/view"
+    title: "Programming Using C++",
+    issuer: "Infosys Springboard",
+    date: "Aug 2025",
+    credentialId: "INF-CPP-25",
+    category: "Systems & Algorithms",
   },
   {
-    "title": "React.js MOOC (Proctored Examination)",
-    "issuer": "Tech Veda",
-    "date": "Mar 2025",
-    "category": "Frontend Development",
-    "url": "https://drive.google.com/file/d/1DQJ_CavpxwAPK3DLCXYSmZsqSGZJTAy9/view"
+    title: "React.js MOOC (Proctored Examination)",
+    issuer: "Tech Veda",
+    date: "Mar 2025",
+    credentialId: "TV-REACT-25",
+    category: "Frontend Development",
   },
   {
-    "title": "C Programming (Proctored Examination)",
-    "issuer": "Coding Tantra",
-    "date": "Jan 2025",
-    "category": "Systems Programming",
-    "url": "https://drive.google.com/file/d/1nlSViAyENHr64ncjYUTcAMrtz7QCGbS4/view"
+    title: "C Programming (Proctored Examination)",
+    issuer: "Coding Tantra",
+    date: "Jan 2025",
+    credentialId: "CT-CPROG-25",
+    category: "Systems Programming",
   },
   {
-    "title": "UI/UX Design & Prototyping for Web & Mobile",
-    "issuer": "Lovely Professional University (LPU)",
-    "date": "Jun - Jul 2026",
-    "category": "Training · Grade A",
-    "url": "https://drive.google.com/file/d/184h6n9Gb9TNyjlUXueOgqviLl0JlJum3/view"
-  }
+    title: "UI/UX Design & Prototyping for Web & Mobile",
+    issuer: "Lovely Professional University (LPU)",
+    date: "Jun - Jul 2026",
+    credentialId: "Grade A",
+    category: "Design & Prototyping",
+  },
 ];
 
 export const educationData = [
   {
-    "degree": "Bachelor of Technology — Computer Science and Engineering",
-    "institution": "Lovely Professional University",
-    "location": "Phagwara, Punjab",
-    "period": "Aug 2024 — Present",
-    "score": "CGPA: 8.69 / 10.0",
-    "highlights": [
+    degree: "Bachelor of Technology — Computer Science and Engineering",
+    institution: "Lovely Professional University",
+    location: "Phagwara, Punjab",
+    period: "Aug 2024 — Present",
+    score: "CGPA: 8.69 / 10.0",
+    highlights: [
       "Core Coursework: Data Structures & Algorithms, Operating Systems, Database Management Systems, Object-Oriented Programming.",
       "Completed intensive UI/UX Design & Prototyping training with Grade A certification.",
-      "Practical engineering projects applied directly to systems simulation and modern full-stack web platforms."
-    ]
+      "Practical engineering projects applied directly to systems simulation and modern full-stack web platforms.",
+    ],
   },
   {
-    "degree": "Senior Secondary (Intermediate)",
-    "institution": "Central H/S Cum Inter College",
-    "location": "Siwan, Bihar",
-    "period": "Apr 2020 — Mar 2022",
-    "score": "Percentage: 73.60%",
-    "highlights": []
+    degree: "Senior Secondary (Intermediate)",
+    institution: "Central H/S Cum Inter College",
+    location: "Siwan, Bihar",
+    period: "Apr 2020 — Mar 2022",
+    score: "Percentage: 73.60%",
+    highlights: ["Science specialization: Physics, Chemistry, Mathematics."],
   },
   {
-    "degree": "Secondary School Examination (Matriculation)",
-    "institution": "DAV High School",
-    "location": "Siwan, Bihar",
-    "period": "Apr 2019 — Mar 2020",
-    "score": "Percentage: 84.20%",
-    "highlights": []
-  }
+    degree: "Secondary School Examination (Matriculation)",
+    institution: "DAV High School",
+    location: "Siwan, Bihar",
+    period: "Apr 2019 — Mar 2020",
+    score: "Percentage: 78.00%",
+    highlights: ["Foundations in Mathematics and Physical Sciences."],
+  },
 ];

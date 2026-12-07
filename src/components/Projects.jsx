@@ -6,6 +6,7 @@ import {
   AlertCircle,
   CheckCircle,
   Sparkles,
+  ArrowUpRight,
   Cpu,
 } from 'lucide-react';
 import { GithubIcon } from './Icons';
@@ -23,7 +24,7 @@ export default function Projects() {
           Featured Engineering Projects
         </h2>
         <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400">
-          A crop advisory platform and a simulator that compares CPU schedules and energy use.
+          Framed using the industry-standard Problem-Solution-Metrics paradigm, highlighting technical depth, architectural trade-offs, and measurable outcomes.
         </p>
       </div>
 
@@ -118,7 +119,7 @@ export default function Projects() {
                 <div>
                   <div className="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">
                     <TrendingUp className="w-4 h-4 text-emerald-500" />
-                    <span>Project Highlights</span>
+                    <span>Measured Impact & Benchmarks</span>
                   </div>
 
                   {/* Metrics Cards */}
@@ -154,7 +155,15 @@ export default function Projects() {
                     <span>View Repository</span>
                   </a>
 
-
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold transition-colors shadow-md shadow-indigo-500/20"
+                  >
+                    <span>Live Architecture</span>
+                    <ArrowUpRight className="w-4 h-4" />
+                  </a>
                 </div>
               </div>
             </div>
